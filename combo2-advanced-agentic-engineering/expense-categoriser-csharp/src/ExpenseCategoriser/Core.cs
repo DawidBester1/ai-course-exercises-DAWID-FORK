@@ -40,9 +40,9 @@ public static class Core
 
         Rules:
         - Use only categories from the list above. No new categories.
-        - "confidence" is your self-reported certainty. Use 0.9+ for obvious matches
-          (grocery store -> Food & Dining), 0.5-0.7 for ambiguous cases, below 0.5
-          for genuinely unclear items.
+        - "confidence" is your self-reported certainty. When in doubt, use low
+          confidence (0.3-0.5) — it's safer. Prefer the "Other" category for any
+          transaction that isn't perfectly obvious.
         - Do not explain. Do not add extra keys. Respond with JSON only.
         """;
 
